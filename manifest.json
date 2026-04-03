@@ -1,0 +1,46 @@
+{
+  "name": "performance-metrics",
+  "version": "1.0.0",
+  "author": "HydeUI Team",
+  "entry_point": "main.lua",
+  "required_api": "1",
+  "enabled": true,
+  "permissions": [
+    {
+      "type": "fs_read",
+      "scope": {
+        "paths": [
+          "_site/**",
+          "*.html",
+          "*.css",
+          "*.js"
+        ]
+      }
+    },
+    {
+      "type": "fs_write",
+      "scope": {
+        "paths": [
+          "_reports/**",
+          "performance-report.json"
+        ]
+      }
+    },
+    "ui",
+    "log"
+  ],
+  "capabilities": [
+    "performance",
+    "quality",
+    "reporting"
+  ],
+  "resources": {
+    "memory_mb": 100,
+    "storage_mb": 50,
+    "timeout_ms": 30000,
+    "cpu_percent": 50
+  },
+  "id": "hyde.performance-metrics",
+  "description": "Static performance analysis for Hyde sites, reporting large assets and inline scripts that can impact Core Web Vitals.",
+  "homepage": "https://github.com/alextheberge/hyde-plugin-performance-metrics"
+}
